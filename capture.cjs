@@ -8,15 +8,21 @@ const {spawn}=require('child_process');
  try {
  const p=await b.newPage({viewport:{width:1360,height:1100},deviceScaleFactor:1});
  await p.goto('http://127.0.0.1:8766');
- await p.waitForFunction(()=>document.querySelectorAll('#source option').length===11);
- await p.locator('#q').fill('2024年末国内经销商数量是多少？');
- await p.locator('#source').selectOption('2024A');
- await p.locator('#submit').click();await p.waitForSelector('article');
- if(!(await p.locator('#answerText').innerText()).includes('2,143'))throw Error('答案未出现');
- await p.screenshot({path:'问答页面截图.png',fullPage:true});
+ await p.waitForFunction(()=>document.querySelectorAll('#source option').length===13);
+ const errors=[];p.on('pageerror',e=>errors.push(String(e)));
+ for(const [metric,name,expected] of [['营业收入','跨公司第8题_收入排名.png','891.75'],['归属于上市公司股东的净利润','跨公司第9题_归母净利润排名.png','318.53']]){
+ await p.locator('#q').fill(`比较贵州茅台、五粮液、泸州老窖2024年${metric}，逐家公司列出金额、证据页，并从高到低排名。`);
+ await p.locator('#source').selectOption('');
+ await p.locator('#submit').click();await p.waitForFunction(v=>document.querySelector('#answerText').textContent.includes(v),expected);
+ if(await p.locator('#results article').count()!==3)throw Error('缺少公司证据');
+ await p.screenshot({path:name,fullPage:true});
+ if(metric==='营业收入')await p.screenshot({path:'问答页面截图.png',fullPage:true});
+ }
  // 额外检查窄屏无横向溢出。
  await p.setViewportSize({width:390,height:844});
  console.log('mobile overflow',await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth));
+ if(errors.length)throw Error(errors.join('\n'));
+ console.log('Both comparison screenshots and browser checks passed');
  } finally {await b.close()}
  } finally {server.kill()}
 })();

@@ -1,12 +1,110 @@
 [
- {"id":"2019A","title":"2019年年度报告","url":"https://static.cninfo.com.cn/finalpage/2020-04-22/1207552562.PDF"},
- {"id":"2019H","title":"2019年半年度报告","url":"https://static.cninfo.com.cn/finalpage/2019-07-18/1206456129.PDF"},
- {"id":"2020A","title":"2020年年度报告","url":"https://static.cninfo.com.cn/finalpage/2021-03-31/1209495421.PDF"},
- {"id":"2020H","title":"2020年半年度报告","url":"https://static.cninfo.com.cn/finalpage/2020-07-29/1208093512.PDF"},
- {"id":"2021A","title":"2021年年度报告","url":"https://static.cninfo.com.cn/finalpage/2022-03-31/1212755849.PDF"},
- {"id":"2023A","title":"2023年年度报告","url":"https://static.cninfo.com.cn/finalpage/2024-04-03/1219506510.PDF"},
- {"id":"2023H","title":"2023年半年度报告","url":"https://static.cninfo.com.cn/finalpage/2023-08-03/1217453695.PDF"},
- {"id":"2024A","title":"2024年年度报告","url":"https://static.cninfo.com.cn/finalpage/2025-04-03/1222993920.PDF"},
- {"id":"2024H","title":"2024年半年度报告","url":"https://static.cninfo.com.cn/finalpage/2024-08-09/1220825189.PDF"},
- {"id":"2025H","title":"2025年半年度报告","url":"https://static.cninfo.com.cn/finalpage/2025-08-13/1224462930.PDF"}
+  {
+    "id": "2019A",
+    "title": "2019年年度报告",
+    "url": "https://static.cninfo.com.cn/finalpage/2020-04-22/1207552562.PDF",
+    "company": "贵州茅台",
+    "code": "600519",
+    "year": 2019,
+    "period": "annual"
+  },
+  {
+    "id": "2019H",
+    "title": "2019年半年度报告",
+    "url": "https://static.cninfo.com.cn/finalpage/2019-07-18/1206456129.PDF",
+    "company": "贵州茅台",
+    "code": "600519",
+    "year": 2019,
+    "period": "half"
+  },
+  {
+    "id": "2020A",
+    "title": "2020年年度报告",
+    "url": "https://static.cninfo.com.cn/finalpage/2021-03-31/1209495421.PDF",
+    "company": "贵州茅台",
+    "code": "600519",
+    "year": 2020,
+    "period": "annual"
+  },
+  {
+    "id": "2020H",
+    "title": "2020年半年度报告",
+    "url": "https://static.cninfo.com.cn/finalpage/2020-07-29/1208093512.PDF",
+    "company": "贵州茅台",
+    "code": "600519",
+    "year": 2020,
+    "period": "half"
+  },
+  {
+    "id": "2021A",
+    "title": "2021年年度报告",
+    "url": "https://static.cninfo.com.cn/finalpage/2022-03-31/1212755849.PDF",
+    "company": "贵州茅台",
+    "code": "600519",
+    "year": 2021,
+    "period": "annual"
+  },
+  {
+    "id": "2023A",
+    "title": "2023年年度报告",
+    "url": "https://static.cninfo.com.cn/finalpage/2024-04-03/1219506510.PDF",
+    "company": "贵州茅台",
+    "code": "600519",
+    "year": 2023,
+    "period": "annual"
+  },
+  {
+    "id": "2023H",
+    "title": "2023年半年度报告",
+    "url": "https://static.cninfo.com.cn/finalpage/2023-08-03/1217453695.PDF",
+    "company": "贵州茅台",
+    "code": "600519",
+    "year": 2023,
+    "period": "half"
+  },
+  {
+    "id": "2024A",
+    "title": "2024年年度报告",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993920.PDF",
+    "company": "贵州茅台",
+    "code": "600519",
+    "year": 2024,
+    "period": "annual"
+  },
+  {
+    "id": "2024H",
+    "title": "2024年半年度报告",
+    "url": "https://static.cninfo.com.cn/finalpage/2024-08-09/1220825189.PDF",
+    "company": "贵州茅台",
+    "code": "600519",
+    "year": 2024,
+    "period": "half"
+  },
+  {
+    "id": "2025H",
+    "title": "2025年半年度报告",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-08-13/1224462930.PDF",
+    "company": "贵州茅台",
+    "code": "600519",
+    "year": 2025,
+    "period": "half"
+  },
+  {
+    "id": "WLY2024A",
+    "company": "五粮液",
+    "code": "000858",
+    "year": 2024,
+    "period": "annual",
+    "title": "2024年度报告全文",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-26/1223311527.PDF"
+  },
+  {
+    "id": "LZ2024A",
+    "company": "泸州老窖",
+    "code": "000568",
+    "year": 2024,
+    "period": "annual",
+    "title": "2024年年度报告全文",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-28/1223350383.pdf"
+  }
 ]
