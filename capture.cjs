@@ -11,13 +11,18 @@ const {spawn}=require('child_process');
  await p.waitForFunction(()=>document.querySelectorAll('#source option').length===13);
  const errors=[];p.on('pageerror',e=>errors.push(String(e)));
  for(const [metric,name,expected] of [['营业收入','跨公司第8题_收入排名.png','891.75'],['归属于上市公司股东的净利润','跨公司第9题_归母净利润排名.png','318.53']]){
- await p.locator('#q').fill(`比较贵州茅台、五粮液、泸州老窖2024年${metric}，逐家公司列出金额、证据页，并从高到低排名。`);
+ await p.locator('#q').fill(`比较知识库全部公司2024年${metric}，逐家公司列出金额、证据页，并从高到低排名。`);
  await p.locator('#source').selectOption('');
  await p.locator('#submit').click();await p.waitForFunction(v=>document.querySelector('#answerText').textContent.includes(v),expected);
- if(await p.locator('#results article').count()!==3)throw Error('缺少公司证据');
+ if(await p.locator('#results article').count()!==11)throw Error('缺少公司证据');
  await p.screenshot({path:name,fullPage:true});
  if(metric==='营业收入')await p.screenshot({path:'问答页面截图.png',fullPage:true});
  }
+ await p.locator('#q').fill('2024年营业收入是多少？');await p.locator('#source').selectOption('2024A');
+ await p.locator('#submit').click();await p.waitForFunction(()=>!document.querySelector('#submit').disabled);
+ await p.locator('#results > details').evaluate(e=>e.open=true);
+ await p.locator('#results > details').scrollIntoViewIfNeeded();
+ await p.locator('#results > details').screenshot({path:'混合检索记录.png'});
  // 额外检查窄屏无横向溢出。
  await p.setViewportSize({width:390,height:844});
  console.log('mobile overflow',await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth));

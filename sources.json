@@ -1,68 +1,5 @@
 [
   {
-    "id": "2019A",
-    "title": "2019年年度报告",
-    "url": "https://static.cninfo.com.cn/finalpage/2020-04-22/1207552562.PDF",
-    "company": "贵州茅台",
-    "code": "600519",
-    "year": 2019,
-    "period": "annual"
-  },
-  {
-    "id": "2019H",
-    "title": "2019年半年度报告",
-    "url": "https://static.cninfo.com.cn/finalpage/2019-07-18/1206456129.PDF",
-    "company": "贵州茅台",
-    "code": "600519",
-    "year": 2019,
-    "period": "half"
-  },
-  {
-    "id": "2020A",
-    "title": "2020年年度报告",
-    "url": "https://static.cninfo.com.cn/finalpage/2021-03-31/1209495421.PDF",
-    "company": "贵州茅台",
-    "code": "600519",
-    "year": 2020,
-    "period": "annual"
-  },
-  {
-    "id": "2020H",
-    "title": "2020年半年度报告",
-    "url": "https://static.cninfo.com.cn/finalpage/2020-07-29/1208093512.PDF",
-    "company": "贵州茅台",
-    "code": "600519",
-    "year": 2020,
-    "period": "half"
-  },
-  {
-    "id": "2021A",
-    "title": "2021年年度报告",
-    "url": "https://static.cninfo.com.cn/finalpage/2022-03-31/1212755849.PDF",
-    "company": "贵州茅台",
-    "code": "600519",
-    "year": 2021,
-    "period": "annual"
-  },
-  {
-    "id": "2023A",
-    "title": "2023年年度报告",
-    "url": "https://static.cninfo.com.cn/finalpage/2024-04-03/1219506510.PDF",
-    "company": "贵州茅台",
-    "code": "600519",
-    "year": 2023,
-    "period": "annual"
-  },
-  {
-    "id": "2023H",
-    "title": "2023年半年度报告",
-    "url": "https://static.cninfo.com.cn/finalpage/2023-08-03/1217453695.PDF",
-    "company": "贵州茅台",
-    "code": "600519",
-    "year": 2023,
-    "period": "half"
-  },
-  {
     "id": "2024A",
     "title": "2024年年度报告",
     "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993920.PDF",
@@ -78,15 +15,6 @@
     "company": "贵州茅台",
     "code": "600519",
     "year": 2024,
-    "period": "half"
-  },
-  {
-    "id": "2025H",
-    "title": "2025年半年度报告",
-    "url": "https://static.cninfo.com.cn/finalpage/2025-08-13/1224462930.PDF",
-    "company": "贵州茅台",
-    "code": "600519",
-    "year": 2025,
     "period": "half"
   },
   {
@@ -106,5 +34,77 @@
     "period": "annual",
     "title": "2024年年度报告全文",
     "url": "https://static.cninfo.com.cn/finalpage/2025-04-28/1223350383.pdf"
+  },
+  {
+    "id": "0023042024A",
+    "company": "洋河股份",
+    "code": "002304",
+    "year": 2024,
+    "period": "annual",
+    "title": "2024年年度报告",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-29/1223370519.PDF"
+  },
+  {
+    "id": "0005962024A",
+    "company": "古井贡酒",
+    "code": "000596",
+    "year": 2024,
+    "period": "annual",
+    "title": "2024年年度报告",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-28/1223320623.PDF"
+  },
+  {
+    "id": "6008092024A",
+    "company": "山西汾酒",
+    "code": "600809",
+    "year": 2024,
+    "period": "annual",
+    "title": "2024年年度报告",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-30/1223414537.PDF"
+  },
+  {
+    "id": "6033692024A",
+    "company": "今世缘",
+    "code": "603369",
+    "year": 2024,
+    "period": "annual",
+    "title": "2024年年度报告",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-30/1223416277.PDF"
+  },
+  {
+    "id": "6031982024A",
+    "company": "迎驾贡酒",
+    "code": "603198",
+    "year": 2024,
+    "period": "annual",
+    "title": "2024年年度报告",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-29/1223377012.PDF"
+  },
+  {
+    "id": "6035892024A",
+    "company": "口子窖",
+    "code": "603589",
+    "year": 2024,
+    "period": "annual",
+    "title": "2024年年度报告",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-29/1223370055.PDF"
+  },
+  {
+    "id": "6007022024A",
+    "company": "舍得酒业",
+    "code": "600702",
+    "year": 2024,
+    "period": "annual",
+    "title": "2024年年度报告",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-03-22/1222869176.PDF"
+  },
+  {
+    "id": "6007792024A",
+    "company": "水井坊",
+    "code": "600779",
+    "year": 2024,
+    "period": "annual",
+    "title": "2024年年度报告",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-30/1223414387.PDF"
   }
 ]

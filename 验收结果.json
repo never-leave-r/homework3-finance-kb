@@ -1,0 +1,23 @@
+{
+  "unique_companies": 11,
+  "reports": 12,
+  "pages": 2139,
+  "chunks": 3493,
+  "ruled_tables": 2574,
+  "numeric_candidate_pages": 1120,
+  "candidate_pages_without_ruled_tables": 10,
+  "key_financial_cells_checked": 22,
+  "panorama_questions": 2,
+  "panorama_company_rows": 22,
+  "vector_dimension": 128,
+  "vector_method": "TF-IDF + randomized truncated SVD (LSA), cosine",
+  "bm25": true,
+  "fusion": "RRF(k=60)",
+  "test_cases": 6,
+  "test_passed": 6,
+  "pdf_pages": 1,
+  "answers_usable": 9,
+  "failed_question_ids": [
+    7
+  ]
+}

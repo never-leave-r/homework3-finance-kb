@@ -1,89 +1,5 @@
 [
   {
-    "id": "2019A",
-    "title": "2019年年度报告",
-    "url": "https://static.cninfo.com.cn/finalpage/2020-04-22/1207552562.PDF",
-    "company": "贵州茅台",
-    "code": "600519",
-    "year": 2019,
-    "period": "annual",
-    "pages": 123,
-    "sha256": "2a2b384ab09a7bc295fd2e33b999acdf4212340b0141031c991060dea2fad03d",
-    "downloaded": "2026-12-20T23:57:04.299173+08:00"
-  },
-  {
-    "id": "2019H",
-    "title": "2019年半年度报告",
-    "url": "https://static.cninfo.com.cn/finalpage/2019-07-18/1206456129.PDF",
-    "company": "贵州茅台",
-    "code": "600519",
-    "year": 2019,
-    "period": "half",
-    "pages": 95,
-    "sha256": "daba316bdb5bed2db8af915c91515213548d79bdff0f5444ebfc95d8d57e3a5a",
-    "downloaded": "2026-12-20T23:57:05.146114+08:00"
-  },
-  {
-    "id": "2020A",
-    "title": "2020年年度报告",
-    "url": "https://static.cninfo.com.cn/finalpage/2021-03-31/1209495421.PDF",
-    "company": "贵州茅台",
-    "code": "600519",
-    "year": 2020,
-    "period": "annual",
-    "pages": 120,
-    "sha256": "464e4c179a18ebea566c5ddc5a4dbcfb83824227e9a10eb1ba0baa23c9d58d2c",
-    "downloaded": "2026-12-20T23:57:06.428444+08:00"
-  },
-  {
-    "id": "2020H",
-    "title": "2020年半年度报告",
-    "url": "https://static.cninfo.com.cn/finalpage/2020-07-29/1208093512.PDF",
-    "company": "贵州茅台",
-    "code": "600519",
-    "year": 2020,
-    "period": "half",
-    "pages": 92,
-    "sha256": "4072a6a0a19c73d09386c1990d580fdb71f12730e14fb42fc1e9fd4780551b63",
-    "downloaded": "2026-12-20T23:57:07.382404+08:00"
-  },
-  {
-    "id": "2021A",
-    "title": "2021年年度报告",
-    "url": "https://static.cninfo.com.cn/finalpage/2022-03-31/1212755849.PDF",
-    "company": "贵州茅台",
-    "code": "600519",
-    "year": 2021,
-    "period": "annual",
-    "pages": 124,
-    "sha256": "f65effdde58bcea99fd6bdb53f61b31d5c432e6dfb2661e5caf05156a433ea5a",
-    "downloaded": "2026-12-20T23:57:08.780251+08:00"
-  },
-  {
-    "id": "2023A",
-    "title": "2023年年度报告",
-    "url": "https://static.cninfo.com.cn/finalpage/2024-04-03/1219506510.PDF",
-    "company": "贵州茅台",
-    "code": "600519",
-    "year": 2023,
-    "period": "annual",
-    "pages": 143,
-    "sha256": "2125ff97a452ea79b0d784e2432f7d224b6aecc330b644b593477d69e22f4ed1",
-    "downloaded": "2026-12-20T23:57:10.188297+08:00"
-  },
-  {
-    "id": "2023H",
-    "title": "2023年半年度报告",
-    "url": "https://static.cninfo.com.cn/finalpage/2023-08-03/1217453695.PDF",
-    "company": "贵州茅台",
-    "code": "600519",
-    "year": 2023,
-    "period": "half",
-    "pages": 102,
-    "sha256": "68e0f9f282227e9502ae201320c8358d98dfce25643f7d595a1a869eeea5c222",
-    "downloaded": "2026-12-20T23:57:11.223637+08:00"
-  },
-  {
     "id": "2024A",
     "title": "2024年年度报告",
     "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993920.PDF",
@@ -93,7 +9,7 @@
     "period": "annual",
     "pages": 143,
     "sha256": "5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30",
-    "downloaded": "2026-12-20T23:57:12.393623+08:00"
+    "downloaded": "2026-12-23T18:30:09.637497+08:00"
   },
   {
     "id": "2024H",
@@ -105,19 +21,7 @@
     "period": "half",
     "pages": 105,
     "sha256": "898b37d6529d0042aa66461bae11b84a47f9337c2ff1d572155bfa71fca77c58",
-    "downloaded": "2026-12-20T23:57:13.587405+08:00"
-  },
-  {
-    "id": "2025H",
-    "title": "2025年半年度报告",
-    "url": "https://static.cninfo.com.cn/finalpage/2025-08-13/1224462930.PDF",
-    "company": "贵州茅台",
-    "code": "600519",
-    "year": 2025,
-    "period": "half",
-    "pages": 103,
-    "sha256": "c80fb7180169469053c396e65315414368bcfa9f1f1d4e3bf793c8fb327e6b0c",
-    "downloaded": "2026-12-20T23:57:14.445479+08:00"
+    "downloaded": "2026-12-23T18:30:10.736568+08:00"
   },
   {
     "id": "WLY2024A",
@@ -129,7 +33,7 @@
     "url": "https://static.cninfo.com.cn/finalpage/2025-04-26/1223311527.PDF",
     "pages": 147,
     "sha256": "b737191a758994a35e9442d46847de771fe48b758feb9a7f35601def922435e7",
-    "downloaded": "2026-12-20T23:57:23.132705+08:00"
+    "downloaded": "2026-12-23T18:30:12.895716+08:00"
   },
   {
     "id": "LZ2024A",
@@ -141,6 +45,102 @@
     "url": "https://static.cninfo.com.cn/finalpage/2025-04-28/1223350383.pdf",
     "pages": 195,
     "sha256": "4c8ab78fac56032945e2ad789fddbc5b6e254251f497eb20c04b73016a03b4de",
-    "downloaded": "2026-12-20T23:57:27.979736+08:00"
+    "downloaded": "2026-12-23T18:30:13.502759+08:00"
+  },
+  {
+    "id": "0023042024A",
+    "company": "洋河股份",
+    "code": "002304",
+    "year": 2024,
+    "period": "annual",
+    "title": "2024年年度报告",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-29/1223370519.PDF",
+    "pages": 173,
+    "sha256": "436928c6acaac79332794412514d191c7e60451e2c093e91a954aebfbde379a2",
+    "downloaded": "2026-12-23T18:30:25.469103+08:00"
+  },
+  {
+    "id": "0005962024A",
+    "company": "古井贡酒",
+    "code": "000596",
+    "year": 2024,
+    "period": "annual",
+    "title": "2024年年度报告",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-28/1223320623.PDF",
+    "pages": 180,
+    "sha256": "15657fd098bf90d43337fde37536bb492b8372094fae2e07ac5f5da5254618f2",
+    "downloaded": "2026-12-23T18:30:56.705149+08:00"
+  },
+  {
+    "id": "6008092024A",
+    "company": "山西汾酒",
+    "code": "600809",
+    "year": 2024,
+    "period": "annual",
+    "title": "2024年年度报告",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-30/1223414537.PDF",
+    "pages": 167,
+    "sha256": "78de5a7c9d36eca230c96dce5dbba261747ca9044588dcd7537cc96399888daf",
+    "downloaded": "2026-12-23T18:31:06.585762+08:00"
+  },
+  {
+    "id": "6033692024A",
+    "company": "今世缘",
+    "code": "603369",
+    "year": 2024,
+    "period": "annual",
+    "title": "2024年年度报告",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-30/1223416277.PDF",
+    "pages": 173,
+    "sha256": "b42c8bc47bf90836eb87eeef2a715ce9d37572f52db6809c4bed34d6fabb0377",
+    "downloaded": "2026-12-23T18:31:15.266633+08:00"
+  },
+  {
+    "id": "6031982024A",
+    "company": "迎驾贡酒",
+    "code": "603198",
+    "year": 2024,
+    "period": "annual",
+    "title": "2024年年度报告",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-29/1223377012.PDF",
+    "pages": 218,
+    "sha256": "cf551fdd11a8bc5e5e925646d7bc9f141e844a7165e995911d9cb614a40b4dc2",
+    "downloaded": "2026-12-23T18:31:24.030268+08:00"
+  },
+  {
+    "id": "6035892024A",
+    "company": "口子窖",
+    "code": "603589",
+    "year": 2024,
+    "period": "annual",
+    "title": "2024年年度报告",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-29/1223370055.PDF",
+    "pages": 231,
+    "sha256": "d1259d8ed0139dc9d32a8c5b31741cb6741f5f7efd0230e059271d8d275dfbcc",
+    "downloaded": "2026-12-23T18:31:33.089259+08:00"
+  },
+  {
+    "id": "6007022024A",
+    "company": "舍得酒业",
+    "code": "600702",
+    "year": 2024,
+    "period": "annual",
+    "title": "2024年年度报告",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-03-22/1222869176.PDF",
+    "pages": 202,
+    "sha256": "7b29f3f5c93f0aa9f3f032a47bc3b71165fe73cc96559d9cfc9033e00946e1a9",
+    "downloaded": "2026-12-23T18:31:52.778329+08:00"
+  },
+  {
+    "id": "6007792024A",
+    "company": "水井坊",
+    "code": "600779",
+    "year": 2024,
+    "period": "annual",
+    "title": "2024年年度报告",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-30/1223414387.PDF",
+    "pages": 205,
+    "sha256": "ed676abaaefb33729b1d8dc449ef74f565c2366bfd5326f8781e8bdc85715838",
+    "downloaded": "2026-12-23T18:32:00.903468+08:00"
   }
 ]
